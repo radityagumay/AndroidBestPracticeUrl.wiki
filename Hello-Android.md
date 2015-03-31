@@ -1,8 +1,20 @@
 Welcome to the AndroidBestPracticeUrl wiki!
 
-https://guides.codepath.com/android/Handling-Configuration-Changes
+// Android Desing in Structure
+https://github.com/futurice/android-best-practices/blob/master/README.md
 
-// Library
+// Tips and Tricks
+http://www.developerphil.com/android-studio-tips-tricks-moving-around/
+http://www.developerphil.com/android-studio-tips-of-the-day-roundup-1/
+http://www.developerphil.com/android-studio-tips-of-the-day-roundup-2/
+http://www.developerphil.com/android-studio-tips-of-the-day-roundup-3/
+http://www.developerphil.com/android-studio-tips-of-the-day-roundup-4/
+
+// Articles
+https://guides.codepath.com/android/Handling-Configuration-Changes
+http://greendao-orm.com/
+
+// Libraries
 https://android-arsenal.com/
 http://www.andevcon.com/news/46-android-developer-libraries-by-category
 https://android-libs.com/
