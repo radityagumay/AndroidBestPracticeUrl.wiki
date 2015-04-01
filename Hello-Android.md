@@ -13,6 +13,7 @@ http://www.developerphil.com/android-studio-tips-of-the-day-roundup-4/
 // Articles
 https://guides.codepath.com/android/Handling-Configuration-Changes
 http://greendao-orm.com/
+http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html
 
 // Libraries
 https://android-arsenal.com/
