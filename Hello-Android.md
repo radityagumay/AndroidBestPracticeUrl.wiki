@@ -1,31 +1,31 @@
 <h3>Android Desing in Structure</h3>
 https://github.com/futurice/android-best-practices/blob/master/README.md
 
-// Tips and Tricks
+<h3>Tips and Tricks</h3>
 http://www.developerphil.com/android-studio-tips-tricks-moving-around/
 http://www.developerphil.com/android-studio-tips-of-the-day-roundup-1/
 http://www.developerphil.com/android-studio-tips-of-the-day-roundup-2/
 http://www.developerphil.com/android-studio-tips-of-the-day-roundup-3/
 http://www.developerphil.com/android-studio-tips-of-the-day-roundup-4/
 
-// Articles
+<h3>Articles</h3>
 https://guides.codepath.com/android/Handling-Configuration-Changes
 http://greendao-orm.com/
 http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html
 
-// Libraries
+<h3>Libraries</h3>
 https://android-arsenal.com/
 http://www.andevcon.com/news/46-android-developer-libraries-by-category
 https://android-libs.com/
  
-// Sample Login Screen
+<h3>Sample Login Screen</h3>
 http://javapapers.com/android/beautiful-android-login-screen-design-tutorial/
 
-// Sample Android Design
+<h3>Sample Android Design</h3>
 https://www.pinterest.com/timoa/
 
-// Android lollipop change navigation bar color
+<h3>Android lollipop change navigation bar color</h3>
 http://stackoverflow.com/questions/27839105/android-lollipop-change-navigation-bar-color
 
-// Google Color
+<h3>Google Color</h3>
 http://www.google.com/design/spec/style/color.html#color-color-palette
