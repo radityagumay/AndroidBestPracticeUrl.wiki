@@ -1,6 +1,6 @@
 Welcome to the AndroidBestPracticeUrl wiki!
 
-// Android Desing in Structure
+// Android Desing in Structure <br/>
 https://github.com/futurice/android-best-practices/blob/master/README.md
 
 // Tips and Tricks
