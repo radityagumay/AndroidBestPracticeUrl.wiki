@@ -2,8 +2,10 @@
 https://github.com/futurice/android-best-practices/blob/master/README.md
 
 <h3>Tips and Tricks</h3>
-http://www.developerphil.com/android-studio-tips-tricks-moving-around/
-http://www.developerphil.com/android-studio-tips-of-the-day-roundup-1/
+<ul>
+<li>http://www.developerphil.com/android-studio-tips-tricks-moving-around/</li>
+<li>http://www.developerphil.com/android-studio-tips-of-the-day-roundup-1/</li>
+</ul>
 http://www.developerphil.com/android-studio-tips-of-the-day-roundup-2/
 http://www.developerphil.com/android-studio-tips-of-the-day-roundup-3/
 http://www.developerphil.com/android-studio-tips-of-the-day-roundup-4/
