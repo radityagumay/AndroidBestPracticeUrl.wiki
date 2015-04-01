@@ -18,6 +18,7 @@ https://github.com/futurice/android-best-practices/blob/master/README.md
 <li><a href="https://medium.com/@BashaChris/the-android-viewpager-has-become-a-fairly-popular-component-among-android-apps-its-simple-6bca403b16d4">View Pager Component</a></li>
 
 http://www.androidzeitgeist.com/2012/10/examining-viewpager-2.html
+https://github.com/radityagumay/ParallaxPagerTransformer
 </ul>
 
 <h3>Libraries</h3>
