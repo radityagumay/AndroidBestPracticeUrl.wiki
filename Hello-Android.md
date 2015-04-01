@@ -3,12 +3,11 @@ https://github.com/futurice/android-best-practices/blob/master/README.md
 
 <h3>Tips and Tricks</h3>
 <ul>
-<li>http://www.developerphil.com/android-studio-tips-tricks-moving-around/</li>
-<li>http://www.developerphil.com/android-studio-tips-of-the-day-roundup-1/</li>
-</ul>
-http://www.developerphil.com/android-studio-tips-of-the-day-roundup-2/
-http://www.developerphil.com/android-studio-tips-of-the-day-roundup-3/
-http://www.developerphil.com/android-studio-tips-of-the-day-roundup-4/
+<li><a href="http://www.developerphil.com/android-studio-tips-tricks-moving-around/">Android Studio Tips and Tricks Moving Around</a></li>
+<li><a href="http://www.developerphil.com/android-studio-tips-of-the-day-roundup-1/">Android Studio Tips and Tricks Moving Around 1</a></li>
+<li><a href="http://www.developerphil.com/android-studio-tips-of-the-day-roundup-2/">Android Studio Tips and Tricks Moving Around 2</a></li>
+<li><a href="http://www.developerphil.com/android-studio-tips-of-the-day-roundup-3/">Android Studio Tips and Tricks Moving Around 3</a></li>
+<li><a href="http://www.developerphil.com/android-studio-tips-of-the-day-roundup-4/">Android Studio Tips and Tricks Moving Around 4</a></li>
 
 <h3>Articles</h3>
 https://guides.codepath.com/android/Handling-Configuration-Changes
