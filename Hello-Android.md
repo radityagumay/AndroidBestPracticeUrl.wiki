@@ -8,11 +8,15 @@ https://github.com/futurice/android-best-practices/blob/master/README.md
 <li><a href="http://www.developerphil.com/android-studio-tips-of-the-day-roundup-2/">Android Studio Tips and Tricks Moving Around 2</a></li>
 <li><a href="http://www.developerphil.com/android-studio-tips-of-the-day-roundup-3/">Android Studio Tips and Tricks Moving Around 3</a></li>
 <li><a href="http://www.developerphil.com/android-studio-tips-of-the-day-roundup-4/">Android Studio Tips and Tricks Moving Around 4</a></li>
+</ul>
 
 <h3>Articles</h3>
-https://guides.codepath.com/android/Handling-Configuration-Changes
-http://greendao-orm.com/
-http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html
+<ul>
+<li><a href="https://guides.codepath.com/android/Handling-Configuration-Changes">Handling Configuration Changes (codepath.com)</a></li>
+<li><a href="http://greendao-orm.com/">Green Dao</a></li>
+<li><a href="
+http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html">Retaining Object Across Config Changes</a></li>
+</ul>
 
 <h3>Libraries</h3>
 https://android-arsenal.com/
