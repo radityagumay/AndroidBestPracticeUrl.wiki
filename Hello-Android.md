@@ -14,8 +14,7 @@ https://github.com/futurice/android-best-practices/blob/master/README.md
 <ul>
 <li><a href="https://guides.codepath.com/android/Handling-Configuration-Changes">Handling Configuration Changes (codepath.com)</a></li>
 <li><a href="http://greendao-orm.com/">Green Dao</a></li>
-<li><a href="
-http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html">Retaining Object Across Config Changes</a></li>
+<li><a href="http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html/">Retaining Object Across Config Changes</a></li>
 </ul>
 
 <h3>Libraries</h3>
