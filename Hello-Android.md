@@ -16,6 +16,8 @@ https://github.com/futurice/android-best-practices/blob/master/README.md
 <li><a href="http://greendao-orm.com/">Green Dao</a></li>
 <li><a href="http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html">Retaining Object Across Config Changes</a></li>
 <li><a href="https://medium.com/@BashaChris/the-android-viewpager-has-become-a-fairly-popular-component-among-android-apps-its-simple-6bca403b16d4">View Pager Component</a></li>
+<li><a href="http://blog.robinchutaux.com/blog/a-smart-way-to-use-retrofit/
+">A smart way to use Retrofit</a></li>
 
 http://www.androidzeitgeist.com/2012/10/examining-viewpager-2.html
 https://github.com/radityagumay/ParallaxPagerTransformer
