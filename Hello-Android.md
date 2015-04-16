@@ -20,6 +20,9 @@ https://github.com/futurice/android-best-practices/blob/master/README.md
 
 http://www.androidzeitgeist.com/2012/10/examining-viewpager-2.html
 https://github.com/radityagumay/ParallaxPagerTransformer
+http://developer.android.com/reference/android/preference/PreferenceScreen.html
+http://jetpad.org/2011/01/creating-a-preference-activity-in-android/
+http://www.kaloer.com/android-preferences
 </ul>
 
 <h3>Libraries</h3>
