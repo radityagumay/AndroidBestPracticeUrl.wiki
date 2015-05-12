@@ -18,6 +18,10 @@ https://github.com/futurice/android-best-practices/blob/master/README.md
 <li><a href="https://medium.com/@BashaChris/the-android-viewpager-has-become-a-fairly-popular-component-among-android-apps-its-simple-6bca403b16d4">View Pager Component</a></li>
 <li><a href="http://blog.robinchutaux.com/blog/a-smart-way-to-use-retrofit/">A smart way to use Retrofit</a></li>
 
+<li><a href="http://simply-developing.blogspot.com/2014/03/customize-alertdialog-buttons-inside.html
+">Customize Alert Dialog 1</a></li>
+<li><a href="http://stackoverflow.com/questions/15085281/set-custom-typefacefont-for-alertdialogs-multiselectitems">Customize Alert Dialog 2</a></li>
+
 http://www.androidzeitgeist.com/2012/10/examining-viewpager-2.html
 https://github.com/radityagumay/ParallaxPagerTransformer
 http://developer.android.com/reference/android/preference/PreferenceScreen.html
