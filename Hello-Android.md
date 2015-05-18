@@ -21,6 +21,7 @@ https://github.com/futurice/android-best-practices/blob/master/README.md
 <li><a href="http://simply-developing.blogspot.com/2014/03/customize-alertdialog-buttons-inside.html
 ">Customize Alert Dialog 1</a></li>
 <li><a href="http://stackoverflow.com/questions/15085281/set-custom-typefacefont-for-alertdialogs-multiselectitems">Customize Alert Dialog 2</a></li>
+<li><a href="http://www.grokkingandroid.com/android-tutorial-writing-your-own-content-provider/">Writing your own Content Provider</a></li>
 
 http://www.androidzeitgeist.com/2012/10/examining-viewpager-2.html
 https://github.com/radityagumay/ParallaxPagerTransformer
