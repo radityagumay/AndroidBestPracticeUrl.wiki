@@ -22,6 +22,7 @@ https://github.com/futurice/android-best-practices/blob/master/README.md
 ">Customize Alert Dialog 1</a></li>
 <li><a href="http://stackoverflow.com/questions/15085281/set-custom-typefacefont-for-alertdialogs-multiselectitems">Customize Alert Dialog 2</a></li>
 <li><a href="http://www.grokkingandroid.com/android-tutorial-writing-your-own-content-provider/">Writing your own Content Provider</a></li>
+<li><a href="https://github.com/coocood/VContentProvider/wiki/How-does-VContentProvider-work%3F">How does VContentProvider work</a></li>
 
 http://www.androidzeitgeist.com/2012/10/examining-viewpager-2.html
 https://github.com/radityagumay/ParallaxPagerTransformer
