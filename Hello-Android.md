@@ -32,10 +32,12 @@ http://www.kaloer.com/android-preferences
 </ul>
 
 <h3>Libraries</h3>
-https://android-arsenal.com/
-http://www.andevcon.com/news/46-android-developer-libraries-by-category
-https://android-libs.com/
- 
+<li><a href="https://android-arsenal.com/">https://android-arsenal.com/</a></li>
+<li><a href="http://www.andevcon.com/news/46-android-developer-libraries-by-category
+">http://www.andevcon.com/news/46-android-developer-libraries-by-category
+</a></li>
+<li><a href="https://android-libs.com/">https://android-libs.com/</a></li>
+
 <h3>Sample Login Screen</h3>
 http://javapapers.com/android/beautiful-android-login-screen-design-tutorial/
 
