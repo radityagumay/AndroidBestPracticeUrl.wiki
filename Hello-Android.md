@@ -37,6 +37,7 @@ http://www.kaloer.com/android-preferences
 ">http://www.andevcon.com/news/46-android-developer-libraries-by-category
 </a></li>
 <li><a href="https://android-libs.com/">https://android-libs.com/</a></li>
+<li><a href="http://android-developers.blogspot.com/2015/05/android-design-support-library.html">Android Design Support Library Material Design<a/></li>
 
 <h3>Sample Login Screen</h3>
 http://javapapers.com/android/beautiful-android-login-screen-design-tutorial/
