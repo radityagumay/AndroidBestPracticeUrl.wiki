@@ -39,6 +39,13 @@ http://www.kaloer.com/android-preferences
 <li><a href="https://android-libs.com/">https://android-libs.com/</a></li>
 <li><a href="http://android-developers.blogspot.com/2015/05/android-design-support-library.html">Android Design Support Library Material Design<a/></li>
 
+<h3>Great Github App Libraries</h3>
+<li><a href="https://github.com/thiagolocatelli">thiagolocatelli</a><li>
+<li><a href="https://github.com/jsonfry">jsonfry</a><li>
+<li><a href="https://github.com/lorensiuswlt">lorensiuswlt</a><li>
+<li><a href="https://github.com/donnfelker">donnfelker</a><li>
+<li><a href="https://github.com/Bearded-Hen/Android-Bootstrap">Android-Bootstrap UI</a><li>
+
 <h3>Sample Login Screen</h3>
 http://javapapers.com/android/beautiful-android-login-screen-design-tutorial/
 
