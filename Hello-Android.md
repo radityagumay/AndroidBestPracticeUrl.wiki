@@ -50,9 +50,10 @@ http://www.kaloer.com/android-preferences
 http://javapapers.com/android/beautiful-android-login-screen-design-tutorial/
 
 <h3>Picasso</h3>
-<li><a href="http://androidappmasters.com/forum/viewtopic.php?t=15">Download image using Picasso</a><li>
-<li><a href="http://jmsliu.com/1954/android-save-downloading-file-locally.html">Download Image Manually</a><li>
-
+<ul>
+<li><a href="http://androidappmasters.com/forum/viewtopic.php?t=15">Download image using Picasso</a></li>
+<li><a href="http://jmsliu.com/1954/android-save-downloading-file-locally.html">Download Image Manually</a></li>
+</ul>
 
 <h3>Sample Android Design</h3>
 https://www.pinterest.com/timoa/
@@ -64,5 +65,7 @@ http://stackoverflow.com/questions/27839105/android-lollipop-change-navigation-b
 http://www.google.com/design/spec/style/color.html#color-color-palette
 
 <h3>Anroid MVP</h3>
-http://antonioleiva.com/mvp-android/
-https://github.com/antoniolg/androidmvp
+<ul>
+<li><a href="http://antonioleiva.com/mvp-android/">Android MVP Article</a></li>
+<li><a href="https://github.com/antoniolg/androidmvp">Android MVP Project</a></li>
+</ul>
