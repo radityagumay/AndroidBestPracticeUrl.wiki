@@ -69,3 +69,9 @@ http://www.google.com/design/spec/style/color.html#color-color-palette
 <li><a href="http://antonioleiva.com/mvp-android/">Android MVP Article</a></li>
 <li><a href="https://github.com/antoniolg/androidmvp">Android MVP Project</a></li>
 </ul>
+
+<h3>Custom Room</h3>
+<ul>
+<li><a href="http://www.paranoidandroid.co/">Paranoid Android</a></li>
+</ul>
+
