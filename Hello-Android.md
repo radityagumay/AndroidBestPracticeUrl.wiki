@@ -49,6 +49,11 @@ http://www.kaloer.com/android-preferences
 <h3>Sample Login Screen</h3>
 http://javapapers.com/android/beautiful-android-login-screen-design-tutorial/
 
+<h3>Picasso</h3>
+<li><a href="http://androidappmasters.com/forum/viewtopic.php?t=15">Download image using Picasso</a><li>
+<li><a href="http://jmsliu.com/1954/android-save-downloading-file-locally.html">Download Image Manually</a><li>
+
+
 <h3>Sample Android Design</h3>
 https://www.pinterest.com/timoa/
 
