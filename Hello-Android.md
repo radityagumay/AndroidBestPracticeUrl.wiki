@@ -62,3 +62,6 @@ http://stackoverflow.com/questions/27839105/android-lollipop-change-navigation-b
 
 <h3>Google Color</h3>
 http://www.google.com/design/spec/style/color.html#color-color-palette
+
+<h3>Anroid MVP</h3>
+http://antonioleiva.com/mvp-android/
