@@ -12,6 +12,7 @@ https://github.com/futurice/android-best-practices/blob/master/README.md
 
 <h3>Articles</h3>
 <ul>
+<li><a href="http://myapptemplates.com/product/sample-android-chat-app-template-with-parse-backend/">Simple Chat Application using Parse as backend</a></li>
 <li><a href="https://guides.codepath.com/android/Handling-Configuration-Changes">Handling Configuration Changes (codepath.com)</a></li>
 <li><a href="http://greendao-orm.com/">Green Dao</a></li>
 <li><a href="http://www.androiddesignpatterns.com/2013/04/retaining-objects-across-config-changes.html">Retaining Object Across Config Changes</a></li>
