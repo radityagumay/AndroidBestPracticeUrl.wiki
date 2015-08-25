@@ -10,6 +10,11 @@ https://github.com/futurice/android-best-practices/blob/master/README.md
 <li><a href="http://www.developerphil.com/android-studio-tips-of-the-day-roundup-4/">Android Studio Tips and Tricks Moving Around 4</a></li>
 </ul>
 
+<h3>MVVM</h3>
+<ul>
+<li><a href="https://github.com/hitherejoe/MVVM_Hacker_News">Android MVVM</a></li>
+</ul>
+
 <h3>Articles</h3>
 <ul>
 <li><a href="http://myapptemplates.com/product/sample-android-chat-app-template-with-parse-backend/">Simple Chat Application using Parse as backend</a></li>
