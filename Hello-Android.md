@@ -1,6 +1,16 @@
 <h3>Android Design Pattern</h3>
 https://github.com/futurice/android-best-practices/blob/master/README.md
 
+<h3>Great Github user</h3>
+<ul>
+<li><a href="https://github.com/hitherejoe">hitherejoe</li>
+<li><a href="https://github.com/JakeWharton">JakeWharton</li>
+<li><a href="https://github.com/Bearded-Hen">Bearded-Hen</li>
+<li><a href="https://github.com/antoniolg">antoniolg</li>
+<li><a href="https://github.com/donnfelker">donnfelker</li>
+
+</ul>
+
 <h3>Tips and Tricks</h3>
 <ul>
 <li><a href="http://www.developerphil.com/android-studio-tips-tricks-moving-around/">Android Studio Tips and Tricks Moving Around</a></li>
