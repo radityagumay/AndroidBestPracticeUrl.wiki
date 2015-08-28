@@ -75,6 +75,7 @@ http://javapapers.com/android/beautiful-android-login-screen-design-tutorial/
 
 <h3>Sample Android Design</h3>
 https://www.pinterest.com/timoa/
+http://sourcey.com/beautiful-android-login-and-signup-screens-with-material-design/
 
 <h3>Android lollipop change navigation bar color</h3>
 http://stackoverflow.com/questions/27839105/android-lollipop-change-navigation-bar-color
