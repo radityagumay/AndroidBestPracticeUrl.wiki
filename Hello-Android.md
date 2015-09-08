@@ -94,6 +94,11 @@ http://www.google.com/design/spec/style/color.html#color-color-palette
 <li><a href="http://www.paranoidandroid.co/">Paranoid Android</a></li>
 </ul>
 
+<h3>RxJava</h3>
+<ul>
+<li><a href="http://blog.stablekernel.com/replace-asynctask-asynctaskloader-rx-observable-rxjava-android-patterns/">Stabel Kernel RxJava</a></li>
+</ul>
+
 <h3>GSON</h3>
 Type listType = new TypeToken<ArrayList<BeanPost>>(){}.getType();
 ArrayList<BeanPost>> beanPostArrayList = new GsonBuilder().create().fromJson(loadJSONFromAsset(), listType);
