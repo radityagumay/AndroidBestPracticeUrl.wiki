@@ -8,7 +8,7 @@ https://github.com/futurice/android-best-practices/blob/master/README.md
 <li><a href="https://github.com/Bearded-Hen">Bearded-Hen</li>
 <li><a href="https://github.com/antoniolg">antoniolg</li>
 <li><a href="https://github.com/donnfelker">donnfelker</li>
-
+<li><a href="https://github.com/rosshambrick">rosshambrick</li>
 </ul>
 
 <h3>Tips and Tricks</h3>
