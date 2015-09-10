@@ -104,6 +104,18 @@ http://www.google.com/design/spec/style/color.html#color-color-palette
 <li><a href="http://stackoverflow.com/questions/18471780/android-adb-retrieve-database-using-run-as">Android ADB</a></li>
 </ul>
 
+http://www.androidhive.info/2014/06/android-streaming-live-camera-video-to-web-page/
+http://stackoverflow.com/questions/20281761/upload-live-android-webcam-video-to-rtp-rtsp-server
+http://stackoverflow.com/questions/7512794/how-to-make-rtsp-server-at-android-phone
+https://github.com/spex66/RTSP-Camera-for-Android
+https://github.com/fyhertz/libstreaming
+http://stackoverflow.com/questions/6349714/the-easiest-way-to-play-an-audio-rtmp-stream-in-android
+http://rtmpdump.mplayerhq.hu/
+http://stackoverflow.com/questions/20366848/live-stream-rtmp-rtsp-player-without-using-webview-wowza-server-on-android
+http://www.walking-productions.com/notslop/2013/01/16/android-live-streaming-courtesy-of-javacv-and-ffmpeg/
+http://www.truiton.com/2015/03/stream-rtmp-live-android/
+
+
 <h3>GSON</h3>
 Type listType = new TypeToken<ArrayList<BeanPost>>(){}.getType();
 ArrayList<BeanPost>> beanPostArrayList = new GsonBuilder().create().fromJson(loadJSONFromAsset(), listType);
