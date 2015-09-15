@@ -104,6 +104,7 @@ http://www.google.com/design/spec/style/color.html#color-color-palette
 <li><a href="http://stackoverflow.com/questions/18471780/android-adb-retrieve-database-using-run-as">Android ADB</a></li>
 </ul>
 
+
 http://www.androidhive.info/2014/06/android-streaming-live-camera-video-to-web-page/
 http://stackoverflow.com/questions/20281761/upload-live-android-webcam-video-to-rtp-rtsp-server
 http://stackoverflow.com/questions/7512794/how-to-make-rtsp-server-at-android-phone
@@ -115,6 +116,13 @@ http://stackoverflow.com/questions/20366848/live-stream-rtmp-rtsp-player-without
 http://www.walking-productions.com/notslop/2013/01/16/android-live-streaming-courtesy-of-javacv-and-ffmpeg/
 http://www.truiton.com/2015/03/stream-rtmp-live-android/
 
+<h3>XMPP Protocol</h3>
+<ul>
+<li><a href="https://davanum.wordpress.com/2007/12/31/android-just-use-smack-api-for-xmpp/
+">Android Smack API 1</a></li>
+<li><a href="https://davanum.wordpress.com/2008/12/29/updated-xmpp-client-for-android/
+">Android Smack API 2</a></li>
+</ul>
 
 <h3>GSON</h3>
 Type listType = new TypeToken<ArrayList<BeanPost>>(){}.getType();
