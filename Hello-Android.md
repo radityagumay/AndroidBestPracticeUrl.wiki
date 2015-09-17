@@ -67,6 +67,11 @@ http://www.kaloer.com/android-preferences
 <h3>Sample Login Screen</h3>
 http://javapapers.com/android/beautiful-android-login-screen-design-tutorial/
 
+<h3>Material Design</h3>
+<ul>
+<li><a href="https://github.com/lightSky/Awesome-MaterialDesign">List Of Awesome Material Design</a></li>
+</ul>
+
 <h3>Picasso</h3>
 <ul>
 <li><a href="http://androidappmasters.com/forum/viewtopic.php?t=15">Download image using Picasso</a></li>
