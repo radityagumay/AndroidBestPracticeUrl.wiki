@@ -133,6 +133,7 @@ http://www.truiton.com/2015/03/stream-rtmp-live-android/
 ">Android Smack API 1</a></li>
 <li><a href="https://davanum.wordpress.com/2008/12/29/updated-xmpp-client-for-android/
 ">Android Smack API 2</a></li>
+<li><a href="https://github.com/meisterfuu/SmackAndroidDemo">SmackAndroidDemo</a></li>
 </ul>
 
 <h3>GSON</h3>
