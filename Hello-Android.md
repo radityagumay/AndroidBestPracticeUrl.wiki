@@ -41,11 +41,11 @@ https://github.com/futurice/android-best-practices/blob/master/README.md
 <li><a href="https://github.com/coocood/VContentProvider/wiki/How-does-VContentProvider-work%3F">How does VContentProvider work</a></li>
 <li><a href="https://github.com/lightSky/Awesome-MaterialDesign">Fully Android Material Design Links</a></li>
 
-http://www.androidzeitgeist.com/2012/10/examining-viewpager-2.html
-https://github.com/radityagumay/ParallaxPagerTransformer
-http://developer.android.com/reference/android/preference/PreferenceScreen.html
-http://jetpad.org/2011/01/creating-a-preference-activity-in-android/
-http://www.kaloer.com/android-preferences
+<li><a href="http://www.androidzeitgeist.com/2012/10/examining-viewpager-2.html">Examining Viewpager</a></li>
+<li><a href="https://github.com/radityagumay/ParallaxPagerTransformer">ParallaxPagerTransformer</a></li>
+<li><a href="http://developer.android.com/reference/android/preference/PreferenceScreen.html">PreferenceScreen</a></li>
+<li><a href="http://jetpad.org/2011/01/creating-a-preference-activity-in-android/">creating-a-preference-activity-in-android</a></li>
+<li><a href="http://www.kaloer.com/android-preferences">android-preferences</a></li>
 </ul>
 
 <h3>Libraries</h3>
