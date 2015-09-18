@@ -1,5 +1,8 @@
 <h3>Android Design Pattern</h3>
-https://github.com/futurice/android-best-practices/blob/master/README.md
+<ul>
+<li><a href="https://github.com/pedrovgs/EffectiveAndroidUI">EffectiveAndroidUI</a></li>
+<li><a href="https://github.com/futurice/android-best-practices/blob/master/README.md">Android Best Practices</a></li>
+</ul>
 
 <h3>Great Github user</h3>
 <ul>
