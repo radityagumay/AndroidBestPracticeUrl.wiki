@@ -93,6 +93,8 @@ http://www.google.com/design/spec/style/color.html#color-color-palette
 <ul>
 <li><a href="http://antonioleiva.com/mvp-android/">Android MVP Article</a></li>
 <li><a href="https://github.com/antoniolg/androidmvp">Android MVP Project</a></li>
+<li><a href="https://github.com/konmik/konmik.github.io/wiki/Introduction-to-Model-View-Presenter-on-Android">MVP Using RxJava</a></li>
+<li><a href="https://github.com/konmik/nucleus">Sample App Using MVP</a></li>
 </ul>
 
 <h3>Custom Room</h3>
