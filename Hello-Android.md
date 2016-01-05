@@ -4,6 +4,12 @@
 <li><a href="https://github.com/futurice/android-best-practices/blob/master/README.md">Android Best Practices</a></li>
 </ul>
 
+<h3>Android Project guidelines</h3>
+<ul>
+<li><a href="https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md">Android Gradle project structure </li>
+<li><a href="https://github.com/ribot/android-guidelines/blob/master/architecture_guidelines/android_architecture.md">Architecture Guidelines</li>
+</ul>
+
 <h3>Great Github user</h3>
 <ul>
 <li><a href="https://github.com/hitherejoe">hitherejoe</li>
@@ -68,6 +74,7 @@
 <li><a href="https://github.com/Bearded-Hen/Android-Bootstrap">Android-Bootstrap UI</a><li>
 <li><a href="https://github.com/OpenHFT/Chronicle-Queue">Chronicle-Queue</a></li>
 </ul>
+
 <h3>Sample Login Screen</h3>
 http://javapapers.com/android/beautiful-android-login-screen-design-tutorial/
 
@@ -115,17 +122,19 @@ http://www.google.com/design/spec/style/color.html#color-color-palette
 <li><a href="http://stackoverflow.com/questions/18471780/android-adb-retrieve-database-using-run-as">Android ADB</a></li>
 </ul>
 
-
-http://www.androidhive.info/2014/06/android-streaming-live-camera-video-to-web-page/
-http://stackoverflow.com/questions/20281761/upload-live-android-webcam-video-to-rtp-rtsp-server
-http://stackoverflow.com/questions/7512794/how-to-make-rtsp-server-at-android-phone
-https://github.com/spex66/RTSP-Camera-for-Android
-https://github.com/fyhertz/libstreaming
-http://stackoverflow.com/questions/6349714/the-easiest-way-to-play-an-audio-rtmp-stream-in-android
-http://rtmpdump.mplayerhq.hu/
-http://stackoverflow.com/questions/20366848/live-stream-rtmp-rtsp-player-without-using-webview-wowza-server-on-android
-http://www.walking-productions.com/notslop/2013/01/16/android-live-streaming-courtesy-of-javacv-and-ffmpeg/
-http://www.truiton.com/2015/03/stream-rtmp-live-android/
+<h3>Android Blog Aricles</h3>
+<ul>
+<li><a href="http://www.androidhive.info/2014/06/android-streaming-live-camera-video-to-web-page/">androidhive</a></li>
+<li><a href="http://stackoverflow.com/questions/20281761/upload-live-android-webcam-video-to-rtp-rtsp-server">Upload Live Android webcam to rtp</a></li>
+<li><a href="http://stackoverflow.com/questions/7512794/how-to-make-rtsp-server-at-android-phone">http://stackoverflow.com/questions/7512794/how-to-make-rtsp-server-at-android-phone</a></li>
+<li><a href="https://github.com/spex66/RTSP-Camera-for-Android">https://github.com/spex66/RTSP-Camera-for-Android</a></li>
+<li><a href="https://github.com/fyhertz/libstreaming">https://github.com/fyhertz/libstreaming</a></li>
+<li><a href="http://stackoverflow.com/questions/6349714/the-easiest-way-to-play-an-audio-rtmp-stream-in-android">http://stackoverflow.com/questions/6349714/the-easiest-way-to-play-an-audio-rtmp-stream-in-android</a></li>
+<li><a href="http://rtmpdump.mplayerhq.hu/">http://rtmpdump.mplayerhq.hu/</a></li>
+<li><a href="http://stackoverflow.com/questions/20366848/live-stream-rtmp-rtsp-player-without-using-webview-wowza-server-on-android">http://stackoverflow.com/questions/20366848/live-stream-rtmp-rtsp-player-without-using-webview-wowza-server-on-android</a></li>
+<li><a href="http://www.walking-productions.com/notslop/2013/01/16/android-live-streaming-courtesy-of-javacv-and-ffmpeg/">http://www.walking-productions.com/notslop/2013/01/16/android-live-streaming-courtesy-of-javacv-and-ffmpeg/</a></li>
+<li><a href="http://www.truiton.com/2015/03/stream-rtmp-live-android/"><http://www.truiton.com/2015/03/stream-rtmp-live-android//a></li>
+</ul>
 
 <h3>XMPP Protocol</h3>
 <ul>
