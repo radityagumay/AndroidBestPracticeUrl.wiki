@@ -36,6 +36,7 @@
 
 <h3>Articles</h3>
 <ul>
+<li><a href="https://realm.io/news/droidcon-jake-wharton-simple-http-retrofit-2/">https://realm.io/news/droidcon-jake-wharton-simple-http-retrofit-2/</a><li>
 <li><a href="http://myapptemplates.com/product/sample-android-chat-app-template-with-parse-backend/">Simple Chat Application using Parse as backend</a></li>
 <li><a href="https://guides.codepath.com/android/Handling-Configuration-Changes">Handling Configuration Changes (codepath.com)</a></li>
 <li><a href="http://greendao-orm.com/">Green Dao</a></li>
