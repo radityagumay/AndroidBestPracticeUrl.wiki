@@ -1,5 +1,7 @@
 <h3>Android Design Pattern</h3>
 <ul>
+<li><a href="https://github.com/richardradics/RxAndroidBootstrap">SOLID android architecture</a></li>
+<li><a href="http://fernandocejas.com/2014/09/03/architecting-android-the-clean-way/">clean android architecture</a></li>
 <li><a href="https://github.com/pedrovgs/EffectiveAndroidUI">EffectiveAndroidUI</a></li>
 <li><a href="https://github.com/futurice/android-best-practices/blob/master/README.md">Android Best Practices</a></li>
 </ul>
