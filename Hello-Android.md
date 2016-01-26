@@ -4,6 +4,7 @@
 <li><a href="http://fernandocejas.com/2014/09/03/architecting-android-the-clean-way/">clean android architecture</a></li>
 <li><a href="https://github.com/pedrovgs/EffectiveAndroidUI">EffectiveAndroidUI</a></li>
 <li><a href="https://github.com/futurice/android-best-practices/blob/master/README.md">Android Best Practices</a></li>
+<li><a href="https://github.com/JakeWharton/u2020">Jake wharton Dagger</a></li>
 </ul>
 
 <h3>Android Project guidelines</h3>
