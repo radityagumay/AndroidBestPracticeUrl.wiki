@@ -5,6 +5,7 @@
 <li><a href="https://github.com/pedrovgs/EffectiveAndroidUI">EffectiveAndroidUI</a></li>
 <li><a href="https://github.com/futurice/android-best-practices/blob/master/README.md">Android Best Practices</a></li>
 <li><a href="https://github.com/JakeWharton/u2020">Jake wharton Dagger</a></li>
+<li><a href="http://antonioleiva.com/dagger-3/">Dagger antonioleiva</a><li>
 </ul>
 
 <h3>Android Project guidelines</h3>
