@@ -1,12 +1,13 @@
 <h3>Android Design Pattern</h3>
 <ul>
-<li><a href="https://github.com/richardradics/RxAndroidBootstrap">SOLID android architecture</a></li>
-<li><a href="http://fernandocejas.com/2014/09/03/architecting-android-the-clean-way/">clean android architecture</a></li>
+<li><a href="https://github.com/richardradics/RxAndroidBootstrap">Solid Android Architecture</a></li>
+<li><a href="http://fernandocejas.com/2014/09/03/architecting-android-the-clean-way/">Clean Android Architecture</a></li>
 <li><a href="https://github.com/pedrovgs/EffectiveAndroidUI">EffectiveAndroidUI</a></li>
 <li><a href="https://github.com/futurice/android-best-practices/blob/master/README.md">Android Best Practices</a></li>
 <li><a href="https://github.com/JakeWharton/u2020">Jake wharton Dagger</a></li>
 <li><a href="http://antonioleiva.com/dagger-3/">Dagger antonioleiva</a></li>
 <li><a href="https://github.com/ribot/android-boilerplate">ribot android boilerplate</a></li>
+<li><a href="https://github.com/android10/Android-CleanArchitecture">Fernando Cejas - Clean Architecture</a></li>
 </ul>
 
 <h3>Android Project guidelines</h3>
