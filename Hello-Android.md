@@ -8,6 +8,7 @@
 <li><a href="http://antonioleiva.com/dagger-3/">Dagger antonioleiva</a></li>
 <li><a href="https://github.com/ribot/android-boilerplate">ribot android boilerplate</a></li>
 <li><a href="https://github.com/android10/Android-CleanArchitecture">Fernando Cejas - Clean Architecture</a></li>
+<li<a href="https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design">Solid Object Oriented Design</a></li>
 </ul>
 
 <h3>Android Project guidelines</h3>
