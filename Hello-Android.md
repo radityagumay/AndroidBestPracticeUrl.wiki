@@ -43,6 +43,7 @@
 
 <h3>Articles</h3>
 <ul>
+<li><a href="http://inthecheesefactory.com/blog/fragment-state-saving-best-practices/en">The Real Best Practices to Save/Restore Activity's and Fragment's state</a></li>
 <li><a href="http://inthecheesefactory.com/blog/retrofit-2.0/en">http://inthecheesefactory.com/blog/retrofit-2.0/en</a></li>
 <li><a href="https://realm.io/news/droidcon-jake-wharton-simple-http-retrofit-2/">https://realm.io/news/droidcon-jake-wharton-simple-http-retrofit-2/</a><li>
 <li><a href="http://myapptemplates.com/product/sample-android-chat-app-template-with-parse-backend/">Simple Chat Application using Parse as backend</a></li>
