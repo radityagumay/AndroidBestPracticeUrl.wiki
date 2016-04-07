@@ -43,6 +43,9 @@
 
 <h3>Articles</h3>
 <ul>
+<li><a href="https://github.com/pedrovgs/EffectiveAndroidUI/tree/master/app/src/main/java/com/github/pedrovgs/effectiveandroidui/ui/fragment">Effective Android UI</a></li>
+<li><a href="http://frogermcs.github.io/dependency-injection-with-dagger-2-the-api/">Dependency Injection Dagger 2 API</a></li>
+<li><a href="http://frogermcs.github.io/dependency-injection-with-dagger-2-custom-scopes/">Depedency Injection Dagger 2 Custom Scope</a></li>
 <li><a href="http://inthecheesefactory.com/blog/fragment-state-saving-best-practices/en">The Real Best Practices to Save/Restore Activity's and Fragment's state</a></li>
 <li><a href="http://inthecheesefactory.com/blog/retrofit-2.0/en">http://inthecheesefactory.com/blog/retrofit-2.0/en</a></li>
 <li><a href="https://realm.io/news/droidcon-jake-wharton-simple-http-retrofit-2/">https://realm.io/news/droidcon-jake-wharton-simple-http-retrofit-2/</a><li>
