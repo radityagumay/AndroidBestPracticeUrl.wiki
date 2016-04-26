@@ -15,6 +15,7 @@
 <ul>
 <li><a href="https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md">Android Gradle project structure </li>
 <li><a href="https://github.com/ribot/android-guidelines/blob/master/architecture_guidelines/android_architecture.md">Architecture Guidelines</li>
+<li><a href="https://github.com/hmkcode/Android.git">hmkcode all android sample code</a></li>
 </ul>
 
 <h3>Great Github user</h3>
