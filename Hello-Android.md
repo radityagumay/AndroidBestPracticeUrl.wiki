@@ -9,6 +9,7 @@
 <li><a href="https://github.com/ribot/android-boilerplate">ribot android boilerplate</a></li>
 <li><a href="https://github.com/android10/Android-CleanArchitecture">Fernando Cejas - Clean Architecture</a></li>
 <li><a href="https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design">Solid Object Oriented Design</a></li>
+<li><a href="http://frogermcs.github.io/instamaterial-recyclerview-animations-done-right/">RecycleView Animations</a></li>
 </ul>
 
 <h3>Android Project guidelines</h3>
