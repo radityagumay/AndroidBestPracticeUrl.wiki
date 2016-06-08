@@ -82,11 +82,11 @@
 
 <h3>Great Github App Libraries</h3>
 <ul>
-<li><a href="https://github.com/thiagolocatelli">thiagolocatelli</a><li>
-<li><a href="https://github.com/jsonfry">jsonfry</a><li>
-<li><a href="https://github.com/lorensiuswlt">lorensiuswlt</a><li>
-<li><a href="https://github.com/donnfelker">donnfelker</a><li>
-<li><a href="https://github.com/Bearded-Hen/Android-Bootstrap">Android-Bootstrap UI</a><li>
+<li><a href="https://github.com/thiagolocatelli">thiagolocatelli</a></li>
+<li><a href="https://github.com/jsonfry">jsonfry</a></li>
+<li><a href="https://github.com/lorensiuswlt">lorensiuswlt</a></li>
+<li><a href="https://github.com/donnfelker">donnfelker</a></li>
+<li><a href="https://github.com/Bearded-Hen/Android-Bootstrap">Android-Bootstrap UI</a></li>
 <li><a href="https://github.com/OpenHFT/Chronicle-Queue">Chronicle-Queue</a></li>
 </ul>
 
