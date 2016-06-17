@@ -12,6 +12,13 @@
 <li><a href="http://frogermcs.github.io/instamaterial-recyclerview-animations-done-right/">RecycleView Animations</a></li>
 </ul>
 
+<h3>Android Animation</h3>
+<ul>
+<li><a href="http://developerlife.com/tutorials/?p=343">Animation Tutorial</li>
+<li><a href="https://developer.android.com/guide/topics/resources/animation-resource.html">Developer Android</li>
+</ul>
+
+
 <h3>Android Project guidelines</h3>
 <ul>
 <li><a href="https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md">Android Gradle project structure </li>
