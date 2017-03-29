@@ -60,6 +60,7 @@
 
 <h3>Articles</h3>
 <ul>
+<li><a href="https://blog.mindorks.com/rxjava2-demo2-downloading-songs-in-android-2ebf91ac3a9a">https://blog.mindorks.com/rxjava2-demo2-downloading-songs-in-android-2ebf91ac3a9a</a></li>
 <li><a href="https://github.com/pedrovgs/EffectiveAndroidUI/tree/master/app/src/main/java/com/github/pedrovgs/effectiveandroidui/ui/fragment">Effective Android UI</a></li>
 <li><a href="http://frogermcs.github.io/dependency-injection-with-dagger-2-the-api/">Dependency Injection Dagger 2 API</a></li>
 <li><a href="http://frogermcs.github.io/dependency-injection-with-dagger-2-custom-scopes/">Depedency Injection Dagger 2 Custom Scope</a></li>
