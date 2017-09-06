@@ -13,6 +13,11 @@
 <li><a href="http://frogermcs.github.io/instamaterial-recyclerview-animations-done-right/">RecycleView Animations</a></li>
 </ul>
 
+<h3>Custom View</h3>
+<ul>
+<li><a href="http://trickyandroid.com/protip-inflating-layout-for-your-custom-view/">CustomView Relative</a></li>
+</ul>
+
 <h3>Kotlin</h3>
 <ul>
 <li><a href="https://github.com/JetradarMobile">JetradarMobile</li>
