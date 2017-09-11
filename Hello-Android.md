@@ -64,6 +64,12 @@
 <li><a href="https://github.com/hitherejoe/MVVM_Hacker_News">Android MVVM</a></li>
 </ul>
 
+<h3>Dialog</h3>
+<ul>
+<li><a href="https://github.com/Othershe/NiceDialog
+">Custom DialogFragment</a></li>
+</ul>
+
 <h3>Articles</h3>
 <ul>
 <li><a href="https://blog.mindorks.com/rxjava2-demo2-downloading-songs-in-android-2ebf91ac3a9a">https://blog.mindorks.com/rxjava2-demo2-downloading-songs-in-android-2ebf91ac3a9a</a></li>
