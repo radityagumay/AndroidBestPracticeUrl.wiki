@@ -15,6 +15,7 @@
 
 <h3>Custom View</h3>
 <ul>
+<li><a href="https://medium.com/android-bits/android-anchoring-views-to-bottom-sheet-9c9069caf7d4">custom view smooth fab</a></li>
 <li><a href="http://trickyandroid.com/protip-inflating-layout-for-your-custom-view/">CustomView Relative</a></li>
 </ul>
 
