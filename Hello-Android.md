@@ -15,6 +15,8 @@
 
 <h3>Custom View</h3>
 <ul>
+<li><a href="https://github.com/cesardeazevedo/react-native-bottom-sheet-behavior
+">Custom Bottom Sheet</a></li>
 <li><a href="https://medium.com/android-bits/android-anchoring-views-to-bottom-sheet-9c9069caf7d4">custom view smooth fab</a></li>
 <li><a href="http://trickyandroid.com/protip-inflating-layout-for-your-custom-view/">CustomView Relative</a></li>
 <li><a href="https://hackernoon.com/android-draw-a-custom-view-ef79fe2ff54b">Custom View Circle Indicator</a></li>
